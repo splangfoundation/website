@@ -163,7 +163,7 @@ export default function BenchmarksPage() {
           All benchmark source files in SP, C, C++, Rust, Java, Node.js, and Python are open-source and included in the repository under <code className="text-[#0057FF] dark:text-[#00D1FF] font-mono">benchmarks/</code>. You can run the entire automated benchmarking suite with:
         </p>
         <pre className="bg-[#0B1528] p-4 rounded-xl border border-slate-800 dark:border-[#0A1F44] font-mono text-xs text-cyan-300 overflow-x-auto mb-4 shadow-inner">
-          git clone https://github.com/shantopaul/SP-Language.git&#10;cd SP-Language&#10;python benchmarks/run_benchmarks.py --all --iterations 10
+          git clone https://github.com/splangfoundation/splang.git&#10;cd SP-Language&#10;python benchmarks/run_benchmarks.py --all --iterations 10
         </pre>
         <p className="text-xs text-slate-500 dark:text-slate-400">
           The runner will automatically compile all source variants with highest optimization flags (-O3 / LTO), warm up memory caches, and output structured latency percentiles (P50, P90, P99).

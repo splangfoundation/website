@@ -112,7 +112,7 @@ export const Navbar: React.FC = () => {
             <ThemeToggle variant="segmented" />
 
             <a
-              href="https://github.com/shantopaul/SP-Language"
+              href="https://github.com/splangfoundation/splang"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-[#0A1F44] bg-white dark:bg-[#081735]/80 text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:border-[#0057FF]/40 dark:hover:border-cyan-500/40 hover:bg-slate-50 dark:hover:bg-[#0A1F44] transition-all text-sm font-medium shadow-sm"
@@ -189,7 +189,7 @@ export const Navbar: React.FC = () => {
           </div>
           <div className="pt-2 flex flex-col gap-2.5">
             <a
-              href="https://github.com/shantopaul/SP-Language"
+              href="https://github.com/splangfoundation/splang"
               target="_blank"
               rel="noopener noreferrer"
               className="min-h-[44px] flex items-center justify-center gap-2 w-full py-2.5 rounded-xl border border-slate-200 dark:border-[#0A1F44] bg-white dark:bg-[#081735] text-slate-800 dark:text-slate-200 text-sm font-medium hover:border-[#0057FF]/40 shadow-sm"

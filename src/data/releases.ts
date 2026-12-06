@@ -84,7 +84,7 @@ export const CURRENT_RELEASE: ReleaseInfo = {
       format: ".tar.gz",
       size: "22.8 MB",
       sha256: "a1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0",
-      url: "https://github.com/shantopaul/SP-Language/releases/download/v4.0.0/sp-4.0.0-linux-x86_64.tar.gz",
+      url: "https://github.com/splangfoundation/splang/releases/download/v4.0.0/sp-4.0.0-linux-x86_64.tar.gz",
       primary: true,
     },
     {
@@ -94,7 +94,7 @@ export const CURRENT_RELEASE: ReleaseInfo = {
       format: ".tar.gz",
       size: "21.9 MB",
       sha256: "b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01",
-      url: "https://github.com/shantopaul/SP-Language/releases/download/v4.0.0/sp-4.0.0-linux-arm64.tar.gz",
+      url: "https://github.com/splangfoundation/splang/releases/download/v4.0.0/sp-4.0.0-linux-arm64.tar.gz",
     },
     {
       os: "macOS",
@@ -103,7 +103,7 @@ export const CURRENT_RELEASE: ReleaseInfo = {
       format: ".tar.gz",
       size: "23.4 MB",
       sha256: "c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef012",
-      url: "https://github.com/shantopaul/SP-Language/releases/download/v4.0.0/sp-4.0.0-macos-arm64.tar.gz",
+      url: "https://github.com/splangfoundation/splang/releases/download/v4.0.0/sp-4.0.0-macos-arm64.tar.gz",
       primary: true,
     },
     {
@@ -113,7 +113,7 @@ export const CURRENT_RELEASE: ReleaseInfo = {
       format: ".tar.gz",
       size: "23.9 MB",
       sha256: "d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0123",
-      url: "https://github.com/shantopaul/SP-Language/releases/download/v4.0.0/sp-4.0.0-macos-x64.tar.gz",
+      url: "https://github.com/splangfoundation/splang/releases/download/v4.0.0/sp-4.0.0-macos-x64.tar.gz",
     },
     {
       os: "Source",
@@ -122,7 +122,7 @@ export const CURRENT_RELEASE: ReleaseInfo = {
       format: ".tar.gz",
       size: "4.8 MB",
       sha256: "e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01234",
-      url: "https://github.com/shantopaul/SP-Language/archive/refs/tags/v4.0.0.tar.gz",
+      url: "https://github.com/splangfoundation/splang/archive/refs/tags/v4.0.0.tar.gz",
     },
   ],
 };

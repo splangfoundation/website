@@ -135,7 +135,7 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2 text-xs">
               <li>
                 <a
-                  href="https://github.com/shantopaul/SP-Language"
+                  href="https://github.com/splangfoundation/splang"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#0057FF] dark:hover:text-cyan-400 transition-colors flex items-center gap-1.5"
@@ -151,7 +151,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href="https://github.com/shantopaul/SP-Language/issues"
+                  href="https://github.com/splangfoundation/splang/issues"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#0057FF] dark:hover:text-cyan-400 transition-colors"

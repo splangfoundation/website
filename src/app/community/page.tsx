@@ -40,7 +40,7 @@ export default function CommunityPage() {
             </p>
           </div>
           <a
-            href="https://github.com/shantopaul/SP-Language"
+            href="https://github.com/splangfoundation/splang"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -62,7 +62,7 @@ export default function CommunityPage() {
             </p>
           </div>
           <a
-            href="https://github.com/shantopaul/SP-Language/issues"
+            href="https://github.com/splangfoundation/splang/issues"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -84,7 +84,7 @@ export default function CommunityPage() {
             </p>
           </div>
           <a
-            href="https://github.com/shantopaul/SP-Language/pulls"
+            href="https://github.com/splangfoundation/splang/pulls"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -105,7 +105,7 @@ export default function CommunityPage() {
           </p>
           <ol className="list-decimal list-inside space-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 font-mono">
             <li>
-              Clone repository: <code className="text-[#0057FF] dark:text-[#00D1FF] bg-slate-100 dark:bg-[#020D21] px-2 py-0.5 rounded border border-slate-200 dark:border-[#0A1F44]">git clone https://github.com/shantopaul/SP-Language.git</code>
+              Clone repository: <code className="text-[#0057FF] dark:text-[#00D1FF] bg-slate-100 dark:bg-[#020D21] px-2 py-0.5 rounded border border-slate-200 dark:border-[#0A1F44]">git clone https://github.com/splangfoundation/splang.git</code>
             </li>
             <li>
               Configure build: <code className="text-[#0057FF] dark:text-[#00D1FF] bg-slate-100 dark:bg-[#020D21] px-2 py-0.5 rounded border border-slate-200 dark:border-[#0A1F44]">cmake -B build -S . -DCMAKE_BUILD_TYPE=Release</code>

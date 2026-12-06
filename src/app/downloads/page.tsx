@@ -134,7 +134,7 @@ export default function DownloadsPage() {
             </p>
           </div>
           <a
-            href="https://github.com/shantopaul/SP-Language/releases"
+            href="https://github.com/splangfoundation/splang/releases"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-xs text-[#0057FF] dark:text-cyan-300 hover:text-blue-700 dark:hover:text-white font-medium self-start sm:self-auto transition-colors"
